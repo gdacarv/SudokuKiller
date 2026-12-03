@@ -183,6 +183,14 @@ MonoBehaviour:
     m_Key: clue.allWomenAboveMen
     m_Metadata:
       m_Items: []
+  - m_Id: 85395171875741696
+    m_Key: killer.fartherFromVictim
+    m_Metadata:
+      m_Items: []
+  - m_Id: 85395942893674496
+    m_Key: clue.killerFarthestToObject
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

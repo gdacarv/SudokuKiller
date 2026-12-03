@@ -150,6 +150,18 @@ MonoBehaviour:
     m_Localized: Fernando
     m_Metadata:
       m_Items: []
+  - m_Id: 57431689427673088
+    m_Localized: Amber
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57431994357768192
+    m_Localized: Emma
+    m_Metadata:
+      m_Items: []
+  - m_Id: 57432063328903168
+    m_Localized: Garrett
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []

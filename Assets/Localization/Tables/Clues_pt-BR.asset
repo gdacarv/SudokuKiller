@@ -224,6 +224,17 @@ MonoBehaviour:
     m_Localized: Todas as Mulheres estavam acima de todos os Homens
     m_Metadata:
       m_Items: []
+  - m_Id: 85395171875741696
+    m_Localized: "{0} n\xE3o \xE9 a pessoa mais longe da {char.victim}!"
+    m_Metadata:
+      m_Items:
+      - rid: 6722194458415989153
+  - m_Id: 85395942893674496
+    m_Localized: O(a) Assassino(a) era a pessoa mais distante d{objectGender:choose(male|female):o|a|o}
+      {object}
+    m_Metadata:
+      m_Items:
+      - rid: 6722194458415989153
   references:
     version: 2
     RefIds:
@@ -260,3 +271,5 @@ MonoBehaviour:
         - id: 67277241413787648
         - id: 71637598630567936
         - id: 81825770471677952
+        - id: 85395942893674496
+        - id: 85395171875741696

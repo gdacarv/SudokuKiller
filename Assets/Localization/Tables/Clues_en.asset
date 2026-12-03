@@ -216,6 +216,16 @@ MonoBehaviour:
     m_Localized: All Women were above all Men
     m_Metadata:
       m_Items: []
+  - m_Id: 85395171875741696
+    m_Localized: '{0} is not the farthest person to the {char.victim}!'
+    m_Metadata:
+      m_Items:
+      - rid: 6722194458415989152
+  - m_Id: 85395942893674496
+    m_Localized: The Killer was the farthest person to the {object}
+    m_Metadata:
+      m_Items:
+      - rid: 6722194458415989152
   references:
     version: 2
     RefIds:
@@ -252,3 +262,5 @@ MonoBehaviour:
         - id: 67277241413787648
         - id: 71637598630567936
         - id: 81825770471677952
+        - id: 85395942893674496
+        - id: 85395171875741696
