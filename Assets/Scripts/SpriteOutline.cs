@@ -2,7 +2,6 @@ using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.Tilemaps;
 
-[RequireComponent(typeof(Collider2D))]
 public class SpriteOutline : MonoBehaviour
 {
     public enum Mode { FourDirections, EightDirections }
@@ -17,6 +16,7 @@ public class SpriteOutline : MonoBehaviour
     public bool suppressWhileDragging = true;
 
     /// Set to true by external systems (e.g. controller selection) to force the outline visible.
+    /// Has no effect when the object is not interactive.
     public bool IsSelected { get; set; }
 
     /// True while the pointer is over this object and it is the topmost hovered one.
@@ -27,6 +27,9 @@ public class SpriteOutline : MonoBehaviour
 
     /// When set while IsFlashing, replaces outlineColor.
     public Color? FlashColorOverride { get; set; }
+
+    /// False when there is no Collider2D on this object or its children. Then only IsFlashing can show the outline.
+    public bool IsInteractive => _colliders != null && _colliders.Length > 0;
 
     Color CurrentColor => IsFlashing && FlashColorOverride.HasValue ? FlashColorOverride.Value : outlineColor;
 
@@ -214,14 +217,14 @@ public class SpriteOutline : MonoBehaviour
     void Update()
     {
         bool hovered = false;
-        if (inputProvider != null && !(suppressWhileDragging && inputProvider.IsHeld))
+        if (IsInteractive && inputProvider != null && !(suppressWhileDragging && inputProvider.IsHeld))
         {
             Vector3 pointerWorldPos = inputProvider.PointerWorldPosition;
             if (AnyColliderOverlaps(pointerWorldPos))
                 hovered = IsTopmostHovered(pointerWorldPos);
         }
         IsHovered = hovered;
-        _active = hovered || IsSelected || IsFlashing;
+        _active = IsFlashing || (IsInteractive && (hovered || IsSelected));
     }
 
     bool AnyColliderOverlaps(Vector2 worldPoint)

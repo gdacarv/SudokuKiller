@@ -147,6 +147,10 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 6722194805398962331
+  - m_Id: 82376044839952384
+    m_Localized: pessoa
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

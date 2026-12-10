@@ -226,6 +226,12 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 6722194458415989152
+  - m_Id: 87907408351846400
+    m_Localized: '{0} was at least {steps:plural:{} step|{} steps} away from{useAny:
+      any|} {object}'
+    m_Metadata:
+      m_Items:
+      - rid: 6722194458415989152
   references:
     version: 2
     RefIds:
@@ -264,3 +270,4 @@ MonoBehaviour:
         - id: 81825770471677952
         - id: 85395942893674496
         - id: 85395171875741696
+        - id: 87907408351846400

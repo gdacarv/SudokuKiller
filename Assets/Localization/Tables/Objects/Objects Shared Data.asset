@@ -119,6 +119,10 @@ MonoBehaviour:
     m_Key: object.any_object
     m_Metadata:
       m_Items: []
+  - m_Id: 82376044839952384
+    m_Key: object.person
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

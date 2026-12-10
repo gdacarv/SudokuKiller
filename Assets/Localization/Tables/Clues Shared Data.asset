@@ -191,6 +191,10 @@ MonoBehaviour:
     m_Key: clue.killerFarthestToObject
     m_Metadata:
       m_Items: []
+  - m_Id: 87907408351846400
+    m_Key: clue.atLeastXStepsAway
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:
