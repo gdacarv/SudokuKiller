@@ -6,6 +6,14 @@ public enum ComparisonMode { LessThan, EqualTo, GreaterThan }
 public enum PositionComparison { Less, LessOrEqual, Equal, GreaterOrEqual, Greater }
 public enum RegionScope { Row, Column, Section, Board }
 
+/// <summary>How-it-works text shown at the top of a rule asset's Inspector (see RuleEditor).</summary>
+[System.AttributeUsage(System.AttributeTargets.Class, Inherited = false)]
+public sealed class RuleDescriptionAttribute : System.Attribute
+{
+    public readonly string Text;
+    public RuleDescriptionAttribute(string text) => Text = text;
+}
+
 public abstract class Rule : ScriptableObject
 {
     [FormerlySerializedAs("failureMessage")] [SerializeField] private LocalizedString killerFailureMessage;

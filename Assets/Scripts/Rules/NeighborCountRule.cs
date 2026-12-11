@@ -2,7 +2,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Neighbor Count")]
+[RuleDescription("Counts entities matching Neighbor Tags within Radius of my cell, then compares that count with N.\nExample: Equal To 0 = nobody/nothing nearby.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Neighbor Count")]
 public class NeighborCountRule : Rule
 {
     [Tooltip("Tags identifying entities that count as neighbors (AND logic per entry).")]

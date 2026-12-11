@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Matching Cell Tag")]
+[RuleDescription("My cell must hold the same kind of object as the reference entity's cell.\nCompare Keys decides what 'same kind' means; empty = identical tags.\nFails if no reference is on the grid.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Matching Cell Tag")]
 public class MatchingCellTagRule : Rule
 {
     [Tooltip("Tags identifying the reference entity whose tile defines the 'kind' to match (e.g. role=Victim). AND logic per entry.")]

@@ -241,6 +241,11 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 6722194458415989153
+  - m_Id: 88314957513351168
+    m_Localized: '{0} estava imediatamente abaixo de {object}'
+    m_Metadata:
+      m_Items:
+      - rid: 6722194458415989153
   references:
     version: 2
     RefIds:
@@ -280,3 +285,4 @@ MonoBehaviour:
         - id: 85395942893674496
         - id: 85395171875741696
         - id: 87907408351846400
+        - id: 88314957513351168

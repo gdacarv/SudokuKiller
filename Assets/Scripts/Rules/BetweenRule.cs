@@ -2,7 +2,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Between")]
+[RuleDescription("I must be strictly between an entity matching Endpoint A and one matching Endpoint B.\nSame Line: all three on one row or column. Axis Projection: only compares along Axis.\nNegated: I must NOT be between them.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Between")]
 public class BetweenRule : Rule
 {
     public enum BetweenMode

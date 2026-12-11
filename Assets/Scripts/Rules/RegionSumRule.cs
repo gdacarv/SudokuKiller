@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Section Sum")]
+[RuleDescription("Adds the numeric tag Value Key of everyone in my row/column/section/board (me included), then compares the sum with Total.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Section Sum")]
 public class RegionSumRule : Rule
 {
     [Tooltip("Tag key holding a numeric value on each summed occupant (e.g. \"age\", \"value\").")]

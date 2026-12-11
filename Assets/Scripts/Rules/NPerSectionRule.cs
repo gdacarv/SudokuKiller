@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/N Per Section")]
+[RuleDescription("Limits entities matching Tags per section. The count is of OTHERS in my section (not me), and only applies if I match Tags.\nExample: Less Than 1 = at most one per section.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/N Per Section")]
 public class NPerSectionRule : Rule
 {
     public List<GridEntity.TagEntry> tags = new();

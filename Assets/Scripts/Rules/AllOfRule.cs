@@ -2,7 +2,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/All Of")]
+[RuleDescription("Passes only if EVERY rule in Options passes. Empty list or empty slot = no constraint.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/All Of")]
 public class AllOfRule : Rule
 {
     [Tooltip("Passes if ALL of these child rules pass. An empty list is vacuously true. A null entry is a common authoring slip — treated as no constraint.")]

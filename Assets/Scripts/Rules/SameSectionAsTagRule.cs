@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Same Section As Tag")]
+[RuleDescription("I must be in the same section as an entity matching Target Tags. Fails on a cell with no section.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Same Section As Tag")]
 public class SameSectionAsTagRule : Rule
 {
     public List<GridEntity.TagEntry> targetTags = new();

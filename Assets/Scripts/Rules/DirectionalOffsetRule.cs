@@ -3,7 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Directional Offset")]
+[RuleDescription("Direction is where I AM relative to the target.\nExample: 'immediately below the printer' = Direction Down, Exact Distance 1.\nUp/Down also require the same column; Left/Right the same row. Diagonals need the offset on both axes.\nExact Distance 0 = any distance that way. Negated: must NOT be there.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Directional Offset")]
 public class DirectionalOffsetRule : Rule
 {
     // Grid convention (see GridManager.GetCellCenter/WorldToCell): row increases upward, col increases rightward.

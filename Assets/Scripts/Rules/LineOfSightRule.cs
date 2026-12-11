@@ -3,7 +3,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Line Of Sight")]
+[RuleDescription("I must see the target along my row or column (or diagonal, if enabled), with nothing matching Blocker Tags in between.\nNegated: I must NOT see it.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Line Of Sight")]
 public class LineOfSightRule : Rule
 {
     [Tooltip("Tags identifying who/what I must (or must not, with Negated) see (AND logic per entry).")]

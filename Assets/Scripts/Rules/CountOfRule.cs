@@ -2,7 +2,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Count Of")]
+[RuleDescription("Counts how many rules in Options pass, then compares that count with N.\nExample: Equal To 1 = exactly one of them is true.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Count Of")]
 public class CountOfRule : Rule
 {
     [Tooltip("Child rules to evaluate. Null entries are skipped (never count as passing).")]

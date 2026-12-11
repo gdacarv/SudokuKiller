@@ -1,6 +1,7 @@
 using System.Collections.Generic;
 
-[UnityEngine.CreateAssetMenu(menuName = "Sudoku/Rules/Unique By Tag Key")]
+[RuleDescription("Nobody else in my row/column/section/board may have the same value for Key.")]
+[UnityEngine.CreateAssetMenu(menuName = "SudoKillers/Rules/Unique By Tag Key")]
 public class UniqueByTagKeyRule : Rule
 {
     [UnityEngine.Tooltip("Tag key that must be unique within the region (e.g. \"color\", \"name\").")]

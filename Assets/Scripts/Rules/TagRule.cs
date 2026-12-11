@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Tag")]
+[RuleDescription("Checks MY OWN tags, not my position. Mostly useful as the Condition of an If Then rule or as a Killer rule.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Tag")]
 public class TagRule : Rule
 {
     public enum MatchMode { All, Any }

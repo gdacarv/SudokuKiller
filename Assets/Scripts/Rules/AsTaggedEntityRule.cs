@@ -2,7 +2,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/As Tagged Entity")]
+[RuleDescription("Evaluates Inner as if the entity matching Subject Tags were the one being placed, at its current cell.\nUse it to state something about someone else.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/As Tagged Entity")]
 public class AsTaggedEntityRule : Rule
 {
     [Tooltip("Tags identifying the subject(s) to evaluate 'inner' against, in place of whoever this rule is attached to (AND logic per entry).")]

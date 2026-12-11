@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Require Tagged Cell")]
+[RuleDescription("My cell must hold an entity matching Cell Tags (e.g. 'sitting on a chair').\nNegated: my cell must NOT hold one.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Require Tagged Cell")]
 public class RequireTaggedCellRule : Rule
 {
     [Tooltip("All these tags must exist on a GridEntity at the target cell (AND logic).")]

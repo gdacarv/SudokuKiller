@@ -1,6 +1,7 @@
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Not")]
+[RuleDescription("Passes when Inner fails. An empty Inner = no constraint.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Not")]
 public class NotRule : Rule
 {
     [Tooltip("The rule to negate. An empty slot is a common authoring slip (see GridManager.CheckBoardRules) — treated as no constraint, so CanPlace passes.")]

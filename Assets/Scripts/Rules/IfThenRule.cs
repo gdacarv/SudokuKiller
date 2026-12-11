@@ -1,6 +1,7 @@
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/If Then")]
+[RuleDescription("If Condition passes, Consequence must pass too. If Condition fails or is empty, the rule passes.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/If Then")]
 public class IfThenRule : Rule
 {
     [Tooltip("Antecedent. If this fails (or is unset), the rule is vacuously satisfied.")]

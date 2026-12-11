@@ -11,7 +11,8 @@ public enum DistanceMetric
     Euclidean,
 }
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Distance To Tag")]
+[RuleDescription("Compares my distance to the target with Distance (see Comparison and Metric).\nExample: 'next to the plant' = Manhattan, Less Or Equal, 1.\nWith no target on the grid it fails, unless Require All is on.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Distance To Tag")]
 public class DistanceToTagRule : Rule
 {
     [Tooltip("Tags identifying the target object(s) (AND logic per entry — entity must match all entries).")]

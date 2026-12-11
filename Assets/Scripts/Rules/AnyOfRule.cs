@@ -2,7 +2,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Any Of")]
+[RuleDescription("Passes if AT LEAST ONE rule in Options passes. An empty list never passes.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Any Of")]
 public class AnyOfRule : Rule
 {
     [Tooltip("Passes if ANY of these child rules pass. An empty list never passes.")]

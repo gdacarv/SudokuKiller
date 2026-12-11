@@ -3,7 +3,8 @@ using UnityEngine;
 
 public enum GridAxis { Vertical, Horizontal }
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Position Object")]
+[RuleDescription("Compares my row (Vertical) or column (Horizontal) with the target's, at any distance.\nRows grow upward, columns rightward: Vertical + Less = I am below; Horizontal + Less = I am to the left.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Position Object")]
 public class PositionObjectRule : Rule
 {
     [Tooltip("Tags identifying the target object(s) (AND logic — entity must match all entries)")]

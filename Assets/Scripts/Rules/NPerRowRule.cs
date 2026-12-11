@@ -1,7 +1,8 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/N Per Row")]
+[RuleDescription("Limits entities matching Tags per row. The count is of OTHERS in my row (not me), and only applies if I match Tags.\nExample: Less Than 1 = at most one per row.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/N Per Row")]
 public class NPerRowRule : Rule
 {
     public List<GridEntity.TagEntry> tags = new();

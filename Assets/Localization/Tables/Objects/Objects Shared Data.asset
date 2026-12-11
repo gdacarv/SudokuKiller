@@ -123,6 +123,10 @@ MonoBehaviour:
     m_Key: object.person
     m_Metadata:
       m_Items: []
+  - m_Id: 82773840910868480
+    m_Key: object.printer
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

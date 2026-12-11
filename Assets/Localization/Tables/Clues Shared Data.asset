@@ -195,6 +195,10 @@ MonoBehaviour:
     m_Key: clue.atLeastXStepsAway
     m_Metadata:
       m_Items: []
+  - m_Id: 88314957513351168
+    m_Key: clue.immediatelyBelowObject
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

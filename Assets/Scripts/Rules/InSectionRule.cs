@@ -1,6 +1,7 @@
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/In Section")]
+[RuleDescription("I must be in the section with id Target Section.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/In Section")]
 public class InSectionRule : Rule
 {
     public int targetSection;

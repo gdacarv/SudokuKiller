@@ -2,7 +2,8 @@ using System.Collections.Generic;
 using System.Linq;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "Sudoku/Rules/Numeric Tag Compare")]
+[RuleDescription("Compares MY numeric tag (Key) with the target's.\nExample: Key 'age', Greater, Require All = I am older than all of them.")]
+[CreateAssetMenu(menuName = "SudoKillers/Rules/Numeric Tag Compare")]
 public class NumericTagCompareRule : Rule
 {
     [Tooltip("Tag key holding a numeric value on both this entity and each target (e.g. \"age\", \"value\").")]
