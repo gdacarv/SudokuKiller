@@ -199,6 +199,10 @@ MonoBehaviour:
     m_Key: clue.immediatelyBelowObject
     m_Metadata:
       m_Items: []
+  - m_Id: 88384256626122752
+    m_Key: clue.rightOfObject
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

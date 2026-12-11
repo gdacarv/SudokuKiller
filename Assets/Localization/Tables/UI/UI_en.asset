@@ -116,6 +116,10 @@ MonoBehaviour:
     m_Localized: Drafting
     m_Metadata:
       m_Items: []
+  - m_Id: 93533151098298368
+    m_Localized: Office
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds:

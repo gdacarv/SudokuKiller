@@ -107,6 +107,10 @@ MonoBehaviour:
     m_Key: label.drafting
     m_Metadata:
       m_Items: []
+  - m_Id: 93533151098298368
+    m_Key: level.smallOffice
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

@@ -237,6 +237,11 @@ MonoBehaviour:
     m_Metadata:
       m_Items:
       - rid: 6722194458415989152
+  - m_Id: 88384256626122752
+    m_Localized: '{0} is in a column to the right of {object}'
+    m_Metadata:
+      m_Items:
+      - rid: 6722194458415989152
   references:
     version: 2
     RefIds:
@@ -277,3 +282,4 @@ MonoBehaviour:
         - id: 85395171875741696
         - id: 87907408351846400
         - id: 88314957513351168
+        - id: 88384256626122752

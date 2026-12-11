@@ -13,25 +13,25 @@ MonoBehaviour:
   m_Name: Solution
   m_EditorClassIdentifier: Assembly-CSharp-Editor::BoardLayoutPreset
   sceneName: SmallOfficeScene
-  capturedUtc: 2026-11-25 15:10:58
+  capturedUtc: 2026-12-11 16:01:42
   note: 
   placements:
   - objectName: Aaron
     row: 3
-    col: 0
-    worldPosition: {x: 1.4399999, y: 0.8099998, z: 0}
+    col: 3
+    worldPosition: {x: 2.8799999, y: 0.8099998, z: 0}
   - objectName: Bridget
     row: 6
-    col: 4
-    worldPosition: {x: 3.36, y: 2.25, z: 0}
+    col: 0
+    worldPosition: {x: 1.4399999, y: 2.25, z: 0}
   - objectName: Clara
     row: 4
     col: 5
     worldPosition: {x: 3.84, y: 1.2899998, z: 0}
   - objectName: Dorothy
     row: 5
-    col: 3
-    worldPosition: {x: 2.8799999, y: 1.7699999, z: 0}
+    col: 4
+    worldPosition: {x: 3.36, y: 1.7699999, z: 0}
   - objectName: Elliot
     row: 1
     col: 1
